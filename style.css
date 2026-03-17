@@ -1,0 +1,11 @@
+* {
+    color: blue;
+    font-family: Arial, sans-serif;
+
+}
+
+/* h2 uchun alohida rang */
+h2 {
+    color: red;
+    text-align: center;
+}
